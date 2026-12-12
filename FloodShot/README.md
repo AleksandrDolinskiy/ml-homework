@@ -1,4 +1,5 @@
 # FloodShot
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AleksandrDolinskiy/ml-homework/blob/main/FloodShot/FloodShot.ipynb)
 
 ## 1. Бизнес-постановка задачи
 
